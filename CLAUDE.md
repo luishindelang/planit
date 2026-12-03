@@ -55,6 +55,8 @@ die URL muss als `url` mitgegeben werden (sonst entsteht ein neues, leeres Artif
 Andere Chats lesen und beschreiben Bretter über diese Skills (`read_db`/`write_db` mit der URL; das Artifact hängt an Luis' Konto, nicht an diesem Ordner) — das ist kein Eingriff in dieses Repo.
 Braucht PlanIt eine Änderung in einem anderen Projekt → Arbeitsauftrag an einen neuen Chat dort.
 
+**Issues.** Alle Arbeit steht als Issue auf GitHub (`luishindelang/planit`), Etappen als Milestones (heute „Später“ für die Ideen aus `PLAN.md` und „Prüfung offen“ für ausstehende Prüfschritte; `gh issue list --milestone …`). Claude pflegt sie ohne Rückfrage: Neuer Wunsch, Bug oder offener Punkt (auch aus Review, Prüfschritten oder dem Bericht eines Agents) wird sofort ein Issue mit Milestone und Label `enhancement` oder `bug` (dazu `design` für Aussehen/Bedienung, `blockiert`, wenn es auf etwas anderes wartet). Gearbeitet wird nur an einem Issue: Branch `feat/<nr>-<kurz>` bzw. `fix/<nr>-<kurz>`, Häkchen im Issue abhaken, Abweichungen vom Plan als Kommentar, PR mit `Closes #<nr>` im selben Milestone. Was nicht gebaut wird, schließt Claude mit Begründung. Offene Prüfschritte 6/7 einer Fassung gehören ins Issue „Prüfung offen“, nicht nur in die Nachweise.
+
 **Wie die Datei verteilt wird (seit 2.20):** öffentliches GitHub-Repo
 `https://github.com/luishindelang/planit`, Download der aktuellen Fassung unter
 `https://raw.githubusercontent.com/luishindelang/planit/main/code/planit.html`. Nach jeder Fassung
