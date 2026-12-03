@@ -196,14 +196,15 @@ richtig zu bauen? Reihenfolge = Pakete, so abgestimmt.
 - [x] **C6 Code-Kasten** (2.5): fester Zeichensatz für Beispiel-JSON, API-Antwort, SQL.
 
 ### To-do — später
-- [ ] Bild einfügen (Screenshots). **Prämisse:** Dokumentgröße der Datenbank erst messen;
+Stand und Häkchen leben in den GitHub-Issues (s. `CLAUDE.md`, „Issues“); die Nummer steht dahinter.
+- [ ] (#11) Bild einfügen (Screenshots). **Prämisse:** Dokumentgröße der Datenbank erst messen;
   eine `assets`-Fähigkeit steht dieser Umgebung nicht zur Verfügung.
 - [x] Rückgängig (3.03; → N7: eigene Schritte, abgelehnt bei fremder Änderung).
-- [ ] Unsortiert aufräumen (→ E1, Preis).
-- [ ] Freihand-Zeichnen (Datenmodell vorher klären, s. oben).
+- [ ] (#12) Unsortiert aufräumen (→ E1, Preis).
+- [ ] (#13) Freihand-Zeichnen (Datenmodell vorher klären, s. oben).
 - [x] Smart Guides beim Verschieben (2.42, abschaltbar).
-- [ ] Live-Zeiger (`room`).
-- [ ] Warnung ab 800 Elementen.
+- [ ] (#14) Live-Zeiger (`room`).
+- [ ] (#15) Warnung ab 800 Elementen.
 
 <!-- Je Feature ein Eintrag (von den feature-* Skills gepflegt); nach Abschluss auf eine schlanke Zeile kollabieren.
      Muster für einen Eintrag — der Block liegt bewusst INNERHALB dieses Kommentars: als lebendes
